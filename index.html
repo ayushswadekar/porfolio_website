@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayush Wadekar Vlogs — Filmmaker & Computer Engineering Student</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Fullscreen Preloader -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <div class="loader-percentage" id="loader-percentage">0%</div>
+            <div class="loader-bar-container">
+                <div class="loader-bar" id="loader-bar"></div>
+            </div>
+            <p class="loader-text">PRELOADING HIGH-RES FRAMES</p>
+        </div>
+    </div>
+
+    <!-- Section 1: Main Pinned Hero Scroll Section -->
+    <section class="animation-section" id="animation-section">
+        
+        <!-- Top Navigation Overlay -->
+        <header class="top-nav">
+            <div class="nav-left">
+                <span class="highlight-red">CONTENT CREATOR</span>
+                <span>DIGITAL CREATOR</span>
+            </div>
+            <div class="nav-right">
+                <a href="mailto:ayush.s.wadekar@gmail.com" class="nav-link">LETS GROW TOGEATHER <span class="star-icon">✦</span></a>
+            </div>
+        </header>
+
+        <!-- Canvas Container for Frame Animation -->
+        <div class="canvas-container">
+            <canvas id="hero-canvas"></canvas>
+        </div>
+
+        <!-- Hero Overlay -->
+        <div class="hero-overlay">
+            <div class="hero-left">
+                <span class="script-subtitle">Hello, I'm</span>
+                <h1 class="hero-name">AYUSH<br>WADEKAR</h1>
+                <p class="hero-tagline">Filmmaker • YouTuber • Vlogger • Computer Engineering Student</p>
+                <div class="hero-actions">
+                    <a href="https://www.instagram.com/ayush_wadekar_vlogs?igsh=aWdudThvbTliaTls&utm_source=qr" target="_blank" rel="noopener" class="btn-instagram">
+                        <i class="fab fa-instagram"></i> Visit Instagram
+                    </a>
+                    <a href="https://youtube.com/@ayushwadekarvlog?si=I-w9yGuTaXnt3skX" target="_blank" rel="noopener" class="btn-primary">
+                        <i class="fab fa-youtube"></i> YouTube Channel
+                    </a>
+                    <a href="mailto:ayush.s.wadekar@gmail.com" class="btn-secondary">
+                        <i class="fas fa-envelope"></i> Email Me
+                    </a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="badge-pill">
+                    <span class="badge-star">✦</span>
+                    <span class="badge-text">Turning ideas into powerful digital experiences.</span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Section 2: About Me (Who Am I Component) -->
+    <section class="section-padding about-section" id="about">
+        <div class="container grid-2-col">
+            <div class="about-image-wrapper">
+                <div class="image-card">
+                    <img src="frames/ezgif-frame-001.jpg" alt="Ayush Wadekar" class="about-img">
+                    <div class="image-overlay-glow"></div>
+                </div>
+            </div>
+            <div class="about-text-content">
+                <span class="section-subtitle"><i class="fas fa-caret-right"></i> About me</span>
+                <h2 class="section-title">Who Am I</h2>
+                <p class="paragraph">
+                    Welcome to <strong>Ayush Wadekar Vlogs</strong>—a space where cinematic storytelling meets real-life experiences. I create engaging travel vlogs, lifestyle content, tech videos, and behind-the-scenes moments, capturing every journey with creativity and high-quality visuals.
+                </p>
+                <p class="paragraph">
+                    Alongside my passion for content creation, I am pursuing a <strong>Diploma in Computer Engineering at Vidyalankar Polytechnic</strong>, where I continue to develop my technical skills in programming, web development, and software engineering. My goal is to combine technology and creativity to produce unique digital experiences and inspiring visual stories.
+                </p>
+                <p class="paragraph">
+                    Whether it's exploring new places, sharing everyday adventures, experimenting with cinematic filmmaking, or creating content that connects with people, Ayush Wadekar Vlogs is all about documenting meaningful moments and inspiring others to see the world from a fresh perspective.
+                </p>
+                
+                <!-- Skill / Discipline Tags -->
+                <div class="skill-tags">
+                    <span class="tag"><i class="fas fa-video"></i> Filmmaking</span>
+                    <span class="tag"><i class="fas fa-camera"></i> Vlogging</span>
+                    <span class="tag"><i class="fas fa-code"></i> Web Dev</span>
+                    <span class="tag"><i class="fas fa-laptop-code"></i> Computer Engineering</span>
+                </div>
+
+                <div class="about-btn-group">
+                    <a href="https://www.instagram.com/ayush_wadekar_vlogs?igsh=aWdudThvbTliaTls&utm_source=qr" target="_blank" rel="noopener" class="btn-instagram">
+                        <i class="fab fa-instagram"></i> Visit Instagram
+                    </a>
+                    <a href="https://youtube.com/@ayushwadekarvlog?si=I-w9yGuTaXnt3skX" target="_blank" class="btn-primary">
+                        <i class="fab fa-youtube"></i> Visit Channel
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: My Philosophy Component -->
+    <section class="section-padding philosophy-section" id="philosophy">
+        <div class="container">
+            <div class="philosophy-card">
+                <div class="philosophy-header">
+                    <span class="section-subtitle"><i class="fas fa-caret-right"></i> My Philosophy</span>
+                    <h2 class="section-title">Consistency Is The Key To Success</h2>
+                </div>
+
+                <blockquote class="philosophy-quote">
+                    "Consistency is the key to success."
+                </blockquote>
+
+                <div class="philosophy-body">
+                    <p class="paragraph">
+                        I believe that success isn't built overnight—it's achieved through dedication, discipline, and showing up every single day. Every video I create, every story I tell, and every skill I learn is a step toward becoming a better creator and a better version of myself.
+                    </p>
+                    <p class="paragraph">
+                        As a content creator and a Diploma in Computer Engineering student at Vidyalankar Polytechnic, I strive to improve with every project. Whether it's producing cinematic travel vlogs, creating entertaining YouTube Shorts and Instagram Reels, or developing new technical skills, I stay committed to learning, creating, and growing.
+                    </p>
+                </div>
+
+                <div class="philosophy-highlight-badge">
+                    <i class="fas fa-quote-left highlight-icon"></i>
+                    <span><strong>Consistency is not just my motto—it's the foundation of my journey.</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Services / Content I Create Component -->
+    <section class="section-padding services-section" id="content">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle"><i class="fas fa-caret-right"></i> Content I Create</span>
+                <h2 class="section-title">What Can I Do</h2>
+                <p class="section-description">
+                    On <strong>Ayush Wadekar Vlogs</strong>, you'll discover cinematic travel vlogs, lifestyle adventures, creative filmmaking, behind-the-scenes content, technology and creator insights, along with fun and entertaining <strong>YouTube Shorts</strong> and <strong>Instagram Reels</strong>. Every piece of content is created with the goal of inspiring, entertaining, and connecting with people through authentic storytelling and creativity.
+                </p>
+            </div>
+            
+            <div class="cards-grid">
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-video"></i></div>
+                    <h3>Cinematic Travel Vlogs</h3>
+                    <p>Capturing travel experiences, adventures, and everyday moments with professional cinematography and storytelling.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-globe-asia"></i></div>
+                    <h3>Travel & Lifestyle</h3>
+                    <p>Exploring new places, local attractions, road trips, food, and unforgettable experiences from India and beyond.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-camera"></i></div>
+                    <h3>Photography & Filmmaking</h3>
+                    <p>Behind-the-scenes of shoots, cinematic B-roll, camera techniques, editing workflows, and the creative process.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Technology & Creator Life</h3>
+                    <p>Sharing the cameras, gadgets, editing setup, and software tools that power my content creation and engineering journey.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-laugh-beam"></i></div>
+                    <h3>Funny Shorts & Reels</h3>
+                    <p>Creating entertaining, relatable, and humorous short-form content for YouTube Shorts and Instagram Reels, bringing laughter to everyday situations.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-film"></i></div>
+                    <h3>Creative Storytelling</h3>
+                    <p>Turning ordinary moments into engaging visual stories through cinematic filming, smooth editing, and creative direction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: My Goal Component -->
+    <section class="section-padding goal-section" id="goal">
+        <div class="container">
+            <div class="goal-card">
+                <div class="goal-content">
+                    <span class="section-subtitle"><i class="fas fa-caret-right"></i> My Vision</span>
+                    <h2 class="section-title">My Ultimate Goal</h2>
+                    <p class="goal-text">
+                        "To inspire, entertain, and tell memorable stories through high-quality visuals while continuously growing as a filmmaker, creator, and software developer."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: YouTube & Collaboration CTA Component -->
+    <section class="section-padding cta-section" id="youtube-cta">
+        <div class="container">
+            <div class="cta-banner">
+                <div class="cta-text">
+                    <h2>Lets work together on your next project</h2>
+                    <p>For paid collaborations, feel free to DM me on Instagram or email me directly at <a href="mailto:ayush.s.wadekar@gmail.com" class="email-link">ayush.s.wadekar@gmail.com</a>.</p>
+                    <div class="collab-badge">
+                        <i class="fas fa-handshake"></i>
+                        <span>Open for Paid Collaborations & Brand Partnerships</span>
+                    </div>
+                </div>
+                <div class="cta-action-group">
+                    <a href="https://www.instagram.com/ayush_wadekar_vlogs?igsh=aWdudThvbTliaTls&utm_source=qr" target="_blank" rel="noopener" class="btn-instagram">
+                        <i class="fab fa-instagram"></i> DM on Instagram
+                    </a>
+                    <a href="mailto:ayush.s.wadekar@gmail.com" class="btn-primary">
+                        <i class="fas fa-envelope"></i> Email Me
+                    </a>
+                    <a href="https://youtube.com/@ayushwadekarvlog?si=I-w9yGuTaXnt3skX" target="_blank" rel="noopener" class="btn-secondary">
+                        <i class="fab fa-youtube"></i> Visit Channel
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p>© 2026 <strong>Ayush Wadekar Vlogs</strong>. All rights reserved.</p>
+                <p class="footer-email">Paid Collaborations: <a href="mailto:ayush.s.wadekar@gmail.com">ayush.s.wadekar@gmail.com</a></p>
+            </div>
+            <div class="social-links">
+                <a href="mailto:ayush.s.wadekar@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.instagram.com/ayush_wadekar_vlogs?igsh=aWdudThvbTliaTls&utm_source=qr" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@ayushwadekarvlog?si=I-w9yGuTaXnt3skX" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="script.js"></script>
+</body>
+</html>
