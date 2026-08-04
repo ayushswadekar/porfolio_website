@@ -111,7 +111,7 @@ body {
     padding: 120px 0;
     position: relative;
     z-index: 10;
-    background-color: #050505;
+    background-color: transparent;
 }
 
 .container {
@@ -252,10 +252,11 @@ body {
 /* Header & Top Navigation */
 .animation-section {
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;
     position: relative;
-    background-color: #050505;
+    background-color: transparent;
     overflow: hidden;
+    z-index: 10;
 }
 
 .top-nav {
@@ -307,12 +308,14 @@ body {
     font-size: 14px;
 }
 
-/* Canvas Container */
+/* Canvas Container - Fixed full-screen scroll background */
 .canvas-container {
     width: 100vw;
     height: 100vh;
-    position: relative;
-    z-index: 2;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 0;
     pointer-events: none;
 }
 
@@ -490,8 +493,10 @@ canvas {
 }
 
 .philosophy-card {
-    background: linear-gradient(145deg, #141414 0%, #0a0a0a 100%);
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(12, 12, 12, 0.78);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
     border-left: 5px solid #e52521;
     padding: 64px 56px;
     border-radius: 20px;
@@ -535,10 +540,9 @@ canvas {
     flex-shrink: 0;
 }
 
-/* Services / What Can I Do Component (GUARANTEED 100% VISIBILITY) */
 .services-section {
     border-top: 1px solid rgba(255, 255, 255, 0.1);
-    background-color: #050505;
+    background-color: transparent;
 }
 
 .section-header {
@@ -554,7 +558,9 @@ canvas {
 }
 
 .service-card {
-    background: #141414 !important;
+    background: rgba(14, 14, 14, 0.78) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
     border: 1px solid rgba(255, 255, 255, 0.18) !important;
     padding: 40px 32px !important;
     border-radius: 16px !important;
@@ -569,8 +575,8 @@ canvas {
 .service-card:hover {
     border-color: rgba(229, 37, 33, 0.7) !important;
     transform: translateY(-8px) !important;
-    box-shadow: 0 24px 48px rgba(229, 37, 33, 0.2) !important;
-    background: #1a1a1a !important;
+    box-shadow: 0 24px 48px rgba(229, 37, 33, 0.25) !important;
+    background: rgba(24, 24, 24, 0.88) !important;
 }
 
 .card-icon {
@@ -615,8 +621,10 @@ canvas {
 }
 
 .goal-card {
-    background: linear-gradient(135deg, #161616 0%, #0a0a0a 100%);
-    border: 1px solid rgba(229, 37, 33, 0.35);
+    background: rgba(14, 14, 14, 0.78);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(229, 37, 33, 0.4);
     padding: 72px 56px;
     border-radius: 20px;
     position: relative;
@@ -649,8 +657,10 @@ canvas {
 }
 
 .cta-banner {
-    background: linear-gradient(90deg, #161616 0%, #0d0d0d 100%);
-    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(14, 14, 14, 0.78);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
     border-left: 5px solid #e52521;
     padding: 56px;
     border-radius: 20px;
@@ -719,7 +729,11 @@ canvas {
     border-top: 1px solid rgba(255, 255, 255, 0.1);
     font-size: 14px;
     color: #aaaaaa;
-    background-color: #050505;
+    background-color: rgba(5, 5, 5, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    position: relative;
+    z-index: 10;
 }
 
 .footer-content {

@@ -86,14 +86,14 @@ function requestRender() {
 function initScrollTrigger() {
     updateCanvasDimensions();
 
-    // Hero frame scrubbing responsive to scroll
+    // Hero frame scrubbing responsive to full document scroll
     gsap.to(imageSeq, {
         frame: FRAME_COUNT - 1,
         ease: 'none',
         scrollTrigger: {
-            trigger: '#animation-section',
+            trigger: document.body,
             start: 'top top',
-            end: 'bottom top',
+            end: 'bottom bottom',
             scrub: 0.1,
             onUpdate: requestRender
         }
